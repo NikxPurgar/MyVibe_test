@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1a0000, #3d0000, #121212);
+    height: 100vh;
+}
+
+#glava_navigacija{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0,0,0,0.6);
+    margin-right: 10%;
+    margin-left: 10%;
+    margin-top: 2%;
+    height: 10%;
+    border-radius: 100px;
+    max-width: 1400px;
+}
+
+#nav_1{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: auto;
+    margin-left: 10%;
+    gap: 10px;
+    color: #f5f5f5;
+    text-shadow: #3d0000;
+}
+
+#nav_2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    margin-right: 10%;
+    background-color: #f5f5f5;
+}
+
+#logo{
+    height: auto;
+    width: 8%;
+    min-width: 60px;
+}
+
+.gumb_navigacije{
+    padding: 5%;
+    margin-right: 20%;
+}
+
+#gumb_navigacije_1{
+
+}
